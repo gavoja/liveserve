@@ -41,6 +41,7 @@
   "overrides": {
     "get-uri": {
       "basic-ftp": "^6.2.3"
-    }
+    },
+    "minimatch": "^11.0.4"
   }
 }
